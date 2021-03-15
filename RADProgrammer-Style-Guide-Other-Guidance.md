@@ -1,5 +1,5 @@
 ## Always Use The Code Formatter
-Ensure your new code has passed through the [Automatic CodeFormatter](RADProgrammer-StyleGuide-Formatter) _with the RADProgrammer custom profile active_ **before committing** the code to the main developer branch.
+Ensure your new code has passed through the [Automatic CodeFormatter](RADProgrammer-Style-Guide-Code-Formatter) _with the RADProgrammer custom profile active_ **before committing** the code to the main developer branch.
 
 ## Assume Case Sensitivity
 Case typically does not matter in Pascal, however code should always be written in a case-sensitive matter for readability and consistency purposes
