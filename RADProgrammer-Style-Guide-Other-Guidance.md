@@ -13,6 +13,7 @@ Case typically does not matter in Pascal, however code should always be written 
   * [RSP-32507 Inline variable breaks the Methods drop-down box in Navigation Toolbar](https://quality.embarcadero.com/browse/RSP-32507)
   * [RSP-33176 Extract method refactoring broken by inline var definition](https://quality.embarcadero.com/browse/RSP-33176)
   * [RSP-33365 In-block variables break the "Find references"](https://quality.embarcadero.com/browse/RSP-33365)
+  * [RSP-23096 Incorrect debugger values](https://quality.embarcadero.com/browse/RSP-23096)
   * [RSP-22089 Code Formatter Fails on Inline Vars](https://quality.embarcadero.com/browse/RSP-22089)
     * See note from Marco on RSP-28948: _May 14, 2020 The formatter is not related with CodeInsight and LSP and is an area we plan addressing next._
 
