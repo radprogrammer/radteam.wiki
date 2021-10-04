@@ -6,7 +6,7 @@ Case typically does not matter in Pascal, however code should always be written 
 
 ## Assume These Items Are Deprecated
 * Consider `with` to be deprecated and not used
-* Consider `goto` as usually worse than `with`
+* Consider `goto` as usually worse than `with` but can, on rare occasions, simplify very ugly code
 * Consider the System.DateUtil methods `YearsBetween`, `MonthsBetween`, `YearSpan`, and `MonthSpan` as deprecated and use alternatives
 
 * Do not utilize `inline variables` (first introduced in 10.3 in November 2018) until the tooling catches up. Some examples include:
