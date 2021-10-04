@@ -183,4 +183,4 @@ If a method has no parameters, it is preferred to utilize a parenthesis as in th
 
 
 ## Version Control Notes
-* When modifying code that also needs to be refactored, first refactor the code and execute the tests to validate the changes made, commit those refactoring changes and only then proceed to modify the code logic.  **Refactoring-only changes should be separate commits**.
+* When modifying code that also needs to be refactored, first refactor the code and execute the tests to validate the changes made, commit those refactoring changes and only then proceed to modify the code logic.  **Refactoring-only changes should be separate commits**.  (Note: this same rule applies to reformatting a unit.)
