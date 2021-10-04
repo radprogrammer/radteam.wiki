@@ -177,10 +177,6 @@ If a method has no parameters, it is preferred to utilize a parenthesis as in th
 
 ````
 
-## Property Accessors
-* Do not define property Setter and Getter methods that are direct single line assignments or reads of the corresponding field variable
-
-
 ## Test Code Is Production Code
 * Code written for Unit, Integration, Performance, Security, and other testing purposes should generally follow all Style Guide rules
 
