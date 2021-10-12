@@ -31,8 +31,8 @@ Header translations and other external references should follow the conventions 
 
 ## RADProgrammer Code
 * **Visual Component** custom component class names should be prefixed with `TRad`
-* **Unit** names should be prefixed with the `RADProgrammer` namespace followed by a project qualifier as in `RADProgrammer.StyleGuide.MyExample.pas`
-  * Platform specific implementations should be suffixed with a platform designator as in `RADProgrammer.StyleGuide.MyExample.iOS.pas`
+* **Unit** names should be prefixed with `rad` immediately followed by a project identifier as in `radStyleGuide.MyExample.pas`
+  * Platform specific implementations should be suffixed with a platform designator as in `radStyleGuide.MyExample.iOS.pas`
 
 
 ## Pascal Case Conversions
