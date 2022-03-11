@@ -10,9 +10,13 @@ Case typically does not matter in Pascal, however code should always be written 
 * Consider the System.DateUtil methods `YearsBetween`, `MonthsBetween`, `YearSpan`, and `MonthSpan` as deprecated and use alternatives
 
 * Do not utilize `inline variables` (first introduced in 10.3 in November 2018) until the tooling catches up. Some examples include:
+  * [RSP-37209 Breakpoints of inline method are shown active but are not hit](https://quality.embarcadero.com/browse/RSP-37209)
+  * [RSP-36998 Refactoring fails when using inline var delcarations](https://quality.embarcadero.com/browse/RSP-36998)
+  * [RSP-36150 Memory Leak: Inline interface variables in generic method](https://quality.embarcadero.com/browse/RSP-36150)
   * [RSP-32507 Inline variable breaks the Methods drop-down box in Navigation Toolbar](https://quality.embarcadero.com/browse/RSP-32507)
   * [RSP-33176 Extract method refactoring broken by inline var definition](https://quality.embarcadero.com/browse/RSP-33176)
   * [RSP-33365 In-block variables break the "Find references"](https://quality.embarcadero.com/browse/RSP-33365)
+  * [RSP-30155 When using inline variable, Refactor->Rename and Declare Variable functions do not work properly](https://quality.embarcadero.com/browse/RSP-30155)
   * [RSP-23096 Incorrect debugger values](https://quality.embarcadero.com/browse/RSP-23096)
   * [RSP-22089 Code Formatter Fails on Inline Vars](https://quality.embarcadero.com/browse/RSP-22089)
     * See note from Marco on RSP-28948: _May 14, 2020 The formatter is not related with CodeInsight and LSP and is an area we plan addressing next._
