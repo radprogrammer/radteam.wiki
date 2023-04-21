@@ -22,8 +22,9 @@ Header translations and other external references should follow the conventions 
 ## Custom Rules
 * **Enumerated Types** should follow Pascal Case convention without a prefix and always referenced later in code outside its parent unit via its fully qualified name.
 * **Constants** should be defined within a parent class and not have a prefix and always referenced later in code outside its parent unit via its fully qualified name.  If constants need to be defined outside of a class, use UpperCase declarations
-* (Optional) **Method Parameters** should begin with a lowercase 'p' as in `pMyExampleParamter:Integer;` (Parameter prefixes will be dropped when the compiler can provide a warning for a potential conflict between a parameter name and another identifier in scope.)  Parameter names should not be prefixed if specified in externally referenced APIs.
-* (Optional) **Local Variables** should begin with a lowercase 'v' as in `vMyExampleVariable:Integer;` unless they are commonly used and easily recognizable short names (such as counter variables `i`, `j` and using `h` for handle.)
+* (Optional) **Method Parameters** should begin with a lowercase 'a' as in `aMyExampleParamter:Integer;` (Parameter prefixes will be dropped when the compiler can provide a warning for a potential conflict between a parameter name and another identifier in scope.)  Parameter names should not be prefixed if specified/documented in externally referenced APIs.  (In 2023 started migration from 'p' to 'a' prefix mainly to keep p available for pointer prefix historical use which has always been a point of contention of using p prefix but also to get closer to the capital A prefix used by Delphi's auto-generated code. Preference is a lowercase prefix but can use uppercase A if desired.)
+
+* (Deprecated) **Local Variables** should begin with a lowercase 'v' as in `vMyExampleVariable:Integer;` unless they are commonly used and easily recognizable short names (such as counter variables `i`, `j` and using `h` for handle.)
 * **Class Constructors/Destructors** should be named `CreateClass` and `DestroyClass`
 * **Test Classes** are named starting with the name of the class they are testing and ending with `Test` as in `TMyExampleClassTest`
 * **Versioned Interfaces** are suffixed with a numeric version starting with `2` for the second version as in `IMyExampleInterface2`
