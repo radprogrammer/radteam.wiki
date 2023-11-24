@@ -33,9 +33,9 @@ Case typically does not matter in Pascal, however code should always be written 
   * Other:
     * [RSP-36150 Memory Leak: Inline interface variables in generic method](https://quality.embarcadero.com/browse/RSP-36150)  _Fixed in RAD Studio 11, Release 2_
 * Only sparingly use the new feature `Multi-line string literals` introduced in Delphi 12 due to tooling failures. If the tooling failures take as long as inline-variables, consider this feature as broken for at least the next few years.
- * [RSP-43420 multiline string literal class const breaks syncing between IDE form designer and editor](https://quality.embarcadero.com/browse/RSP-43420)
- * [RSP-43408 Multiline string literal containing reserved word breaks down navigation](https://quality.embarcadero.com/browse/RSP-43408)
- * [RSP-43380 Multiline string literals breaks code formatter](https://quality.embarcadero.com/browse/RSP-43380)
+  * [RSP-43420 multiline string literal class const breaks syncing between IDE form designer and editor](https://quality.embarcadero.com/browse/RSP-43420)
+  * [RSP-43408 Multiline string literal containing reserved word breaks down navigation](https://quality.embarcadero.com/browse/RSP-43408)
+  * [RSP-43380 Multiline string literals breaks code formatter](https://quality.embarcadero.com/browse/RSP-43380)
 
   
 ## Auto-generated Code Can Be Left As Is
