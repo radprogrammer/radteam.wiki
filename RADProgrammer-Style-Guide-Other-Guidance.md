@@ -31,7 +31,7 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSP-23984 In for in loop, the inferred var type for an array of real is what?](https://quality.embarcadero.com/browse/RSP-23984)
     * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332)
   * Other:
-    * [RSP-44148 Inline variable declaration do not work after a Label](https://quality.embarcadero.com/browse/RSP-44148)
+    * [RSP-44148 Inline variable declarations do not work after a Label](https://quality.embarcadero.com/browse/RSP-44148)
     * [RSP-36150 Memory Leak: Inline interface variables in generic method](https://quality.embarcadero.com/browse/RSP-36150)  _Fixed in RAD Studio 11, Release 2_
 * Only sparingly use the new feature `Multi-line string literals` introduced in Delphi 12 due to tooling failures. If the tooling failures take as long as inline-variables, consider this feature as broken for at least the next few years.
   * [RSP-43420 multiline string literal class const breaks syncing between IDE form designer and editor](https://quality.embarcadero.com/browse/RSP-43420)
