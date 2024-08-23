@@ -14,6 +14,7 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSP-22089 Code Formatter Fails on Inline Vars](https://quality.embarcadero.com/browse/RSP-22089)
     * [RSP-22909 Formatting of inline var is weird](https://quality.embarcadero.com/browse/RSP-22909)
     * [RSP-28531 Wrong formatting for inline vars](https://quality.embarcadero.com/browse/RSP-28531)
+    * [RSS-1466 Code does not auto-format correctly](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1466)
   * Refactoring:
     * [RSP-30155 When using inline variable, Refactor->Rename and Declare Variable functions do not work properly](https://quality.embarcadero.com/browse/RSP-30155)
     * [RSP-32507 Inline variable breaks the Methods drop-down box in Navigation Toolbar](https://quality.embarcadero.com/browse/RSP-32507) _Marked as "Fixed" in RAD Studio 11, Release 3_
@@ -27,16 +28,20 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSP-23056 Repeated inline var declaration causes repeated debugger variable display](https://quality.embarcadero.com/browse/RSP-23056)
     * [RSP-37209 Breakpoints of inline method are shown active but are not hit](https://quality.embarcadero.com/browse/RSP-37209)
     * [RSP-39997 Debugger seems not able to handle trivial Delphi program using inline variable declarations](https://quality.embarcadero.com/browse/RSP-39997)  _Marked as "Fixed" in RAD Studio 12 Athens_
+    * [RSS-898 Delphi Debugger shows wrong values](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-898)
+    * [RSS-1114 Wrong inline variable evaluation from debugger, if it's declared multiple times](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1114)
   * Type Inference:
     * [RSP-23984 In for in loop, the inferred var type for an array of real is what?](https://quality.embarcadero.com/browse/RSP-23984)
     * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332)
   * Other:
     * [RSP-44148 Inline variable declarations do not work after a Label](https://quality.embarcadero.com/browse/RSP-44148)
     * [RSP-36150 Memory Leak: Inline interface variables in generic method](https://quality.embarcadero.com/browse/RSP-36150)  _Marked as "Fixed" in RAD Studio 11, Release 2_
+    * [RSS-1336 Delphi LSP crashed by inline variable](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1336)
 * Only sparingly use the new feature `Multi-line string literals` introduced in Delphi 12 due to tooling failures. If the tooling failures take as long as inline-variables, consider this feature as broken for at least the next few years.
   * [RSP-43420 multiline string literal class const breaks syncing between IDE form designer and editor](https://quality.embarcadero.com/browse/RSP-43420)
   * [RSP-43408 Multiline string literal containing reserved word breaks down navigation](https://quality.embarcadero.com/browse/RSP-43408)
   * [RSP-43380 Multiline string literals breaks code formatter](https://quality.embarcadero.com/browse/RSP-43380)
+  * [RSS-1146 Code completion affected by Multiline strings](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1146)
 
   
 ## Auto-generated Code Can Be Left As Is
