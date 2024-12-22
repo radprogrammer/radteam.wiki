@@ -34,7 +34,7 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSP-23984 In for in loop, the inferred var type for an array of real is what?](https://quality.embarcadero.com/browse/RSP-23984)
     * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332)
   * Other:
-    * [RSS-2613]Anonymous Method is called differently depending on whether it is declared as an Inline Variable or not(https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-2613)
+    * [RSS-2613 Anonymous Method is called differently depending on whether it is declared as an Inline Variable or not](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-2613)
     * [RSP-25799 TDateTime is wrongly inferred in inline vars](https://quality.embarcadero.com/browse/RSP-25799) 
     * [RSP-44148 Inline variable declarations do not work after a Label](https://quality.embarcadero.com/browse/RSP-44148)
     * [RSP-36150 Memory Leak: Inline interface variables in generic method](https://quality.embarcadero.com/browse/RSP-36150)  _Marked as "Fixed" in RAD Studio 11, Release 2_
