@@ -43,7 +43,7 @@ Case typically does not matter in Pascal, however code should always be written 
   * [RSP-43420 multiline string literal class const breaks syncing between IDE form designer and editor](https://quality.embarcadero.com/browse/RSP-43420)
   * [RSP-43408 Multiline string literal containing reserved word breaks down navigation](https://quality.embarcadero.com/browse/RSP-43408)
   * [RSP-43380 Multiline string literals breaks code formatter](https://quality.embarcadero.com/browse/RSP-43380)
-  * [RSS-1146 Code completion affected by Multiline strings](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1146)
+  * [RSS-1146 Code completion affected by Multiline strings](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1146) _Marked as "Fixed" in RAD Studio 12.2_
 
   
 ## Auto-generated Code Can Be Left As Is
