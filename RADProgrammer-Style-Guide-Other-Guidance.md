@@ -24,8 +24,8 @@ Case typically does not matter in Pascal, however code should always be written 
   * Selection Expansion: (Ctrl-W)
     * [RSP-33550 Code Expansion Breaks with Inline Variables](https://quality.embarcadero.com/browse/RSP-33550)
   * Debugging:
-    * [RSP-23096 Incorrect debugger values](https://quality.embarcadero.com/browse/RSP-23096)
-    * [RSP-23056 Repeated inline var declaration causes repeated debugger variable display](https://quality.embarcadero.com/browse/RSP-23056)
+    * [RSP-23096 Incorrect debugger values](https://quality.embarcadero.com/browse/RSP-23096) _Marked as "Fixed" in RAD Studio 12.2_ in RSP-23056
+    * [RSP-23056 Repeated inline var declaration causes repeated debugger variable display](https://quality.embarcadero.com/browse/RSP-23056) _Marked as "Fixed" in RAD Studio 12.2_
     * [RSP-37209 Breakpoints of inline method are shown active but are not hit](https://quality.embarcadero.com/browse/RSP-37209)
     * [RSP-39997 Debugger seems not able to handle trivial Delphi program using inline variable declarations](https://quality.embarcadero.com/browse/RSP-39997)  _Marked as "Fixed" in RAD Studio 12 Athens_
     * [RSS-898 Delphi Debugger shows wrong values](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-898)
