@@ -32,7 +32,7 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSS-1114 Wrong inline variable evaluation from debugger, if it's declared multiple times](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1114) _Marked as "Fixed" in RAD Studio 12.2_ in RSS-898
   * Type Inference:
     * [RSP-23984 In for in loop, the inferred var type for an array of real is what?](https://quality.embarcadero.com/browse/RSP-23984)
-    * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332)
+    * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332) _Marked as "As Expected" in RAD Studio 13_ (Hard-cast required for types treated differently by the compiler in 32 and 64 bit)
   * Other:
     * [RSS-2613 Anonymous Method is called differently depending on whether it is declared as an Inline Variable or not](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-2613)
     * [RSP-25799 TDateTime is wrongly inferred in inline vars](https://quality.embarcadero.com/browse/RSP-25799) 
