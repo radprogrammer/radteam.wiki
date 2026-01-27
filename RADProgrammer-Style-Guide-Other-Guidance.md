@@ -29,7 +29,7 @@ Case typically does not matter in Pascal, however code should always be written 
     * [RSP-37209 Breakpoints of inline method are shown active but are not hit](https://quality.embarcadero.com/browse/RSP-37209)
     * [RSP-39997 Debugger seems not able to handle trivial Delphi program using inline variable declarations](https://quality.embarcadero.com/browse/RSP-39997)  _Marked as "Fixed" in RAD Studio 12 Athens_
     * [RSS-898 Delphi Debugger shows wrong values](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-898) _Marked as "Fixed" in RAD Studio 12.2_
-    * [RSS-1114 Wrong inline variable evaluation from debugger, if it's declared multiple times](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1114)
+    * [RSS-1114 Wrong inline variable evaluation from debugger, if it's declared multiple times](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1114) _Marked as "Fixed" in RAD Studio 12.2_ in RSS-898
   * Type Inference:
     * [RSP-23984 In for in loop, the inferred var type for an array of real is what?](https://quality.embarcadero.com/browse/RSP-23984)
     * [RSP-28332 The Windows 64 bit compiler infers inline variables incorrectly](https://quality.embarcadero.com/browse/RSP-28332)
